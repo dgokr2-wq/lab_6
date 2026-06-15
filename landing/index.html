@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Городская онлайн библиотека v3.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CityLibrary v3.0</div>
+    <nav>
+      <a href="#features">Функции</a>
+      <a href="#testing">Тестирование</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">информационная система городской библиотеки</p>
+        <h1>Находите книги, оформляйте заявки и отслеживайте выдачу без бумажных очередей</h1>
+        <p class="lead">Городская онлайн библиотека помогает читателю быстро подобрать книгу, сохранить ее в избранное, отправить расширенную заявку в нужный филиал и получить понятный статус обработки.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contacts">Связаться</a>
+          <a class="btn secondary" href="#features">Смотреть функции</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Макет интерфейса">
+        <div class="window-bar"><span></span><span></span><span></span></div>
+        <div class="search-row">
+          <div class="input">Автор, название, категория</div>
+          <div class="button">Найти</div>
+        </div>
+        <div class="book-list">
+          <div class="book active"><b>История родного города</b><small>доступно 4 из 4</small></div>
+          <div class="book"><b>Python для школьников</b><small>доступно 6 из 6</small></div>
+          <div class="book"><b>Электронный каталог библиотек</b><small>доступно 5 из 5</small></div>
+        </div>
+        <div class="status-card">Заявка: новая → одобрена → выдана</div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2>Что вошло в версию 3.0</h2>
+      <div class="grid">
+        <article>
+          <h3>Умный каталог</h3>
+          <p>Поиск по названию, автору, ISBN, категории, году издания и доступности экземпляров.</p>
+        </article>
+        <article>
+          <h3>Избранное</h3>
+          <p>Читатель может отложить интересные книги и вернуться к ним позже.</p>
+        </article>
+        <article>
+          <h3>Расширенная заявка</h3>
+          <p>В заявке указываются телефон, филиал получения, дата визита, цель обращения и комментарий.</p>
+        </article>
+        <article>
+          <h3>Журналирование</h3>
+          <p>Ключевые действия сохраняются в таблице аудита и файле logs/app.log для последующего анализа.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="testing" class="section split">
+      <div>
+        <p class="eyebrow">после beta-тестирования</p>
+        <h2>Версия подготовлена к учебному тестовому окружению</h2>
+        <p>В v3.0 исправлены замечания по поиску, статусам, оформлению заявок, обратной связи и безопасности входа. Для проверки добавлены smoke-test и аудит-скрипт.</p>
+      </div>
+      <ul class="metrics">
+        <li><strong>6</strong><span>участников проверки</span></li>
+        <li><strong>0</strong><span>блокирующих сбоев</span></li>
+        <li><strong>3.0</strong><span>версия схемы БД</span></li>
+      </ul>
+    </section>
+
+    <section id="contacts" class="contacts">
+      <h2>Контакты</h2>
+      <p>Email: support@citylibrary.local</p>
+      <p>Телефон: +7 (900) 100-20-30</p>
+      <p>Проект: настольное приложение Python + Tkinter + SQLite</p>
+    </section>
+  </main>
+</body>
+</html>
